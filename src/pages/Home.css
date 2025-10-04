@@ -1,0 +1,160 @@
+.home-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.home-section {
+  padding: 60px 0;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.home-section:last-child {
+  border-bottom: none;
+}
+
+.section-content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Service Times Section */
+.services h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+  font-weight: 300;
+}
+
+.service-times {
+  font-size: 1.2rem;
+  color: #7f8c8d;
+  margin-bottom: 40px;
+  font-weight: 400;
+}
+
+.map-container {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* About Section */
+.about-snippet {
+  background-color: #f8f9fa;
+}
+
+.about-snippet h2 {
+  color: #2c3e50;
+  margin-bottom: 25px;
+  font-size: 2.2rem;
+  font-weight: 300;
+}
+
+.about-text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 0;
+}
+
+.learn-more-link {
+  color: #3498db;
+  text-decoration: none;
+  margin-left: 5px;
+  font-weight: 500;
+}
+
+.learn-more-link:hover {
+  text-decoration: underline;
+}
+
+/* Events Section */
+.events h2 {
+  color: #2c3e50;
+  margin-bottom: 40px;
+  font-size: 2.2rem;
+  font-weight: 300;
+}
+
+.events-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+/* Donate Section */
+.donate-section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  margin: 0 -20px;
+  padding: 80px 20px;
+}
+
+.donate-section .section-content {
+  max-width: 600px;
+}
+
+.donate-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  font-weight: 300;
+}
+
+.donate-text {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.donate-btn {
+  background-color: white;
+  color: #667eea;
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.donate-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  background-color: #f8f9fa;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .home-page {
+    padding: 0 15px;
+  }
+  
+  .home-section {
+    padding: 40px 0;
+  }
+  
+  .services h2,
+  .about-snippet h2,
+  .events h2 {
+    font-size: 1.8rem;
+  }
+  
+  .events-list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .donate-section {
+    margin: 0 -15px;
+    padding: 60px 15px;
+  }
+  
+  .donate-section h2 {
+    font-size: 2rem;
+  }
+}
